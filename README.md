@@ -1,3 +1,3 @@
-
 - [Sketsa Slim](https://qaharmdz.github.io/playground/sketsa-slim/)
 - [Snippet](https://qaharmdz.github.io/playground/snippet/)
+- [Palette Finder](https://qaharmdz.github.io/playground/palette-finder/)
